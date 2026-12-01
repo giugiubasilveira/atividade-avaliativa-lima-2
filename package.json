@@ -1,0 +1,21 @@
+{
+  "name": "aula07",
+  "version": "1.0.0",
+  "description": "loja de produtos geek  fullstack",
+  "license": "ISC",
+  "author": "giugiubasilveira",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.26.0"
+  },
+  "keywords": []
+}

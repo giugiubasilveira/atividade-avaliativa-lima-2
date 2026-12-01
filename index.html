@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firefly Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Firefly Club ✨</h1>
+        <p>A loja de jogos, itens de decoração e camisetas!</p>
+        <div class="logo-containe">
+        <img src="logo.png" alt="Firefly Club Logo" class="logo-img">
+    </div>
+    </header>
+    
+    <main class="container">
+        <div class="titulo-secao">
+            <div>
+                <h2> Catálogo</h2>
+                <p>Conheça os produtos disponíveis</p>
+            </div>
+            <button id="btnCadastrar" type="button">+ Cadastrar produtos</button>
+        </div>
+        
+        <section id="listarProdutos" class="listar-produtos">
+            <p id="mensagemVazia">Nenhum produto cadastrado</p>
+        </section>
+    </main>
+    
+        <dialog id="modalCadastro">
+        <h2 id="tituloModal">Novo produto</h2>
+        <form id="formProduto">
+            <label for="nome">Nome do Produto</label>
+            <input type="text" id="nome" required>
+            
+            <label for="categoria">Categoria</label>
+            <input type="text" id="categoria" required>
+            
+            <label for="descricao">Descrição</label>
+            <input type="text" id="descricao" required>
+            
+            <label for="marca">Marca</label>
+            <input type="text" id="marca" required>
+           
+            <label for="preco">Preço</label>
+            <input type="number" step="0.01" id="preco" required>
+
+            <label for="quantidade">Quantidade</label>
+            <input type="number" id="quantidade" required>
+            
+            <label for="imagem_url">URL da Imagem do Produto</label>
+            <input type="url" id="imagem_url" placeholder="https://site.com" required>
+            
+            <label for="data_lancamento">Data de Lançamento</label>
+            <input type="date" id="data_lancamento">
+
+            <label for="condicao">Condição</label>
+            <input type="text" id="condicao" placeholder="Novo ou Usado" required>
+            
+            <label for="destaque">Destaque (1 = Sim, 0 = Não)</label>
+            <input type="number" min="0" max="1" id="destaque" value="0">
+
+            <div class="acoes">
+                <button type="button" id="btnCancelar" class="cancelar">Cancelar</button>
+                <button type="submit">Salvar produto</button>
+            </div>
+        </form>
+    </dialog>
+
+    
+    <script src="script.js"></script>
+</body>
+
+</html>
